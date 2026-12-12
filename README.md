@@ -1,12 +1,10 @@
 # LeafAnecdote
 
-Application Android Kotlin + Jetpack Compose.
+Application Android de récits et d’anecdotes.
 
-## Première version
-- Création et classement par catégorie.
+- Création d’histoires classées par type.
 - Bibliothèque locale persistante.
-- Partage de contenu et suppression des éléments.
+- Partage et suppression des récits.
 - Fonctionnement hors ligne.
 
-## Compilation
-GitHub Actions compile l'APK debug à chaque push.
+GitHub Actions compile l’APK debug.
